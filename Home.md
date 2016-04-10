@@ -1,2 +1,4 @@
-This wiki should host all relevant software design and architecture information needed for my Bachelor Thesis 2016.
+Dieses Wiki dokumentiert die Bachelor Thesis 2016 von Sven Heinrich zum Thema "Experience Sampling".
+
+[Forschungsfrage[Forschungsfrage]]
 
