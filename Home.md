@@ -2,3 +2,5 @@ Dieses Wiki dokumentiert die Bachelor Thesis 2016 von Sven Heinrich zum Thema "E
 
 [[Forschungsfrage|Forschungsfrage]]
 
+[[Aktivitätsdiagramme|Aktivitätsdiagramme]]
+
